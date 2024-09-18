@@ -1,1 +1,2 @@
-Welcome to the uthenge wiki!
+# Uthenge
+An online multivendor store for buying and selling of products
