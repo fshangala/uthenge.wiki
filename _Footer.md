@@ -1,1 +1,1 @@
-https://github.com/fshangala/uthenge.wiki.git
+Testing: https://fshangala.github.io/uthenge
